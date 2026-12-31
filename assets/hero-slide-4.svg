@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 680" width="1600" height="680" role="img" aria-label="বার্ষিক পুরস্কার বিতরণ ও সাংস্কৃতিক সমাবেশ">
+  <defs>
+    <linearGradient id="hs4-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#072919"/>
+      <stop offset="100%" stop-color="#145838"/>
+    </linearGradient>
+    <linearGradient id="hs4-beam" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#F7E29C" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F7E29C" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="680" fill="url(#hs4-bg)"/>
+
+  <!-- Festive stage spotlights -->
+  <polygon points="940,0 740,520 1160,520" fill="url(#hs4-beam)"/>
+  <polygon points="1340,0 1140,520 1560,520" fill="url(#hs4-beam)"/>
+
+  <!-- Festive hanging garland -->
+  <path d="M0 95 Q200 160 400 95 T800 95 T1200 95 T1600 95" fill="none" stroke="#DFBA4D" stroke-width="3.5"/>
+  <g fill="#F7E29C">
+    <circle cx="200" cy="127" r="9"/>
+    <circle cx="600" cy="127" r="9"/>
+    <circle cx="1000" cy="127" r="9"/>
+    <circle cx="1400" cy="127" r="9"/>
+  </g>
+
+  <!-- Stage arch framing -->
+  <path d="M760 510 V245 Q1140 85 1520 245 V510" fill="none" stroke="#C59B27" stroke-width="7"/>
+  <path d="M810 510 V265 Q1140 130 1470 265 V510" fill="none" stroke="#FAF8F2" stroke-width="2" stroke-opacity="0.4"/>
+
+  <!-- Trophy & award table -->
+  <rect x="740" y="505" width="800" height="45" fill="#0A3A23"/>
+  <rect x="1080" y="425" width="120" height="80" rx="6" fill="#C59B27" fill-opacity="0.88"/>
+  <path d="M1115 425 V375 H1165 V425 Z" fill="#F2D37A"/>
+  <path d="M1105 340 H1175 V365 Q1140 405 1105 365 Z" fill="#E5C35A"/>
+  <circle cx="1140" cy="316" r="14" fill="#FAF8F2" fill-opacity="0.9"/>
+
+  <!-- Audience silhouettes -->
+  <rect x="0" y="550" width="1600" height="130" fill="#051C11"/>
+  <g fill="#082819">
+    <circle cx="780" cy="560" r="28"/><ellipse cx="780" cy="620" rx="44" ry="38"/>
+    <circle cx="885" cy="552" r="30"/><ellipse cx="885" cy="618" rx="48" ry="40"/>
+    <circle cx="995" cy="558" r="28"/><ellipse cx="995" cy="620" rx="44" ry="38"/>
+    <circle cx="1295" cy="558" r="28"/><ellipse cx="1295" cy="620" rx="44" ry="38"/>
+    <circle cx="1405" cy="552" r="30"/><ellipse cx="1405" cy="618" rx="48" ry="40"/>
+    <circle cx="1510" cy="560" r="28"/><ellipse cx="1510" cy="620" rx="44" ry="38"/>
+  </g>
+
+  <!-- Left contrast gradient -->
+  <linearGradient id="hs4-ov" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#072818" stop-opacity="0.88"/>
+    <stop offset="56%" stop-color="#072818" stop-opacity="0.34"/>
+    <stop offset="100%" stop-color="#072818" stop-opacity="0.16"/>
+  </linearGradient>
+  <rect width="1600" height="680" fill="url(#hs4-ov)"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="মাদ্রাসার প্রধান একাডেমিক ভবন ও সবুজ প্রাঙ্গণ">
+  <defs>
+    <linearGradient id="g1-s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F5132"/>
+      <stop offset="65%" stop-color="#DCE8DF"/>
+      <stop offset="100%" stop-color="#F6EED9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g1-s)"/>
+  <circle cx="660" cy="110" r="56" fill="#E5C35A" fill-opacity="0.72"/>
+  <rect x="130" y="215" width="540" height="225" rx="6" fill="#FAF8F2" stroke="#C59B27" stroke-width="3"/>
+  <rect x="130" y="215" width="540" height="22" fill="#0F5132"/>
+  <path d="M340 215 Q400 120 460 215 Z" fill="#0F5132" stroke="#C59B27" stroke-width="4"/>
+  <circle cx="400" cy="126" r="7" fill="#C59B27"/>
+  <g fill="#0F5132" fill-opacity="0.78">
+    <path d="M180 330 V280 A20 20 0 0 1 220 280 V330 Z"/>
+    <path d="M250 330 V280 A20 20 0 0 1 290 280 V330 Z"/>
+    <path d="M510 330 V280 A20 20 0 0 1 550 280 V330 Z"/>
+    <path d="M580 330 V280 A20 20 0 0 1 620 280 V330 Z"/>
+  </g>
+  <path d="M345 440 V330 Q400 265 455 330 V440 Z" fill="#0F5132" stroke="#C59B27" stroke-width="4"/>
+  <rect x="0" y="438" width="800" height="94" fill="#175D3C"/>
+  <polygon points="340,438 460,438 540,532 260,532" fill="#E8DFCA"/>
+  <g fill="#0B3B24">
+    <circle cx="80" cy="365" r="55"/><circle cx="720" cy="365" r="55"/>
+  </g>
+  <rect x="0" y="532" width="800" height="68" fill="#0F5132"/>
+  <text x="400" y="574" text-anchor="middle" font-family="'Hind Siliguri', sans-serif" font-size="22" font-weight="600" fill="#FAF8F2">মাদ্রাসার প্রধান একাডেমিক ভবন ও প্রাঙ্গণ</text>
+</svg>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>নোটিশ বোর্ড — তক্তারচালা দাখিল মাদ্রাসা</title>
+  <meta name="description" content="তক্তারচালা দাখিল মাদ্রাসার ভর্তি, পরীক্ষা, ফলাফল, ছুটি ও প্রশাসনিক সকল সরকারি নোটিশ।" />
+  <meta name="theme-color" content="#0F5132" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">মূল অংশে যান</a>
+
+  <div class="ticker-bar" aria-label="সর্বশেষ নোটিশ স্ক্রলার">
+    <span class="ticker-label">সর্বশেষ নোটিশ:</span>
+    <div class="ticker-track-wrap">
+      <div class="ticker-track">
+        <a href="./notices.html#n-admission">২০২৭ শিক্ষাবর্ষে ইবতেদায়ী ও দাখিল শ্রেণিতে ভর্তি আবেদন চলছে — শেষ তারিখ ২০ জানুয়ারি।</a>
+        <span class="ticker-sep" aria-hidden="true">◆</span>
+        <a href="./notices.html#n-exam">দাখিল নির্বাচনি পরীক্ষার ফলাফল ও প্রবেশপত্র বিতরণ সূচি প্রকাশিত।</a>
+        <span class="ticker-sep" aria-hidden="true">◆</span>
+        <a href="./notices.html#n-admin">বার্ষিক ওয়াজ মাহফিল ও পুরস্কার বিতরণী অনুষ্ঠান আগামী ২৫ জানুয়ারি।</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand-link" href="./index.html">
+        <img class="brand-logo" src="./assets/logo.svg" alt="তক্তারচালা দাখিল মাদ্রাসা লোগো" width="360" height="76" />
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="মেনু খুলুন বা বন্ধ করুন" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span><span></span><span></span></label>
+      <nav class="site-nav" aria-label="প্রধান নেভিগেশন">
+        <ul class="nav-list">
+          <li><a href="./index.html">হোম</a></li>
+          <li><a href="./notices.html" aria-current="page">নোটিশ</a></li>
+          <li><a href="./admission.html">ভর্তি তথ্য</a></li>
+          <li><a href="./posts.html">প্রবন্ধ ও সাহিত্য</a></li>
+          <li><a href="./gallery.html">গ্যালারি</a></li>
+          <li><a href="./about.html">আমাদের সম্পর্কে</a></li>
+          <li><a href="./contact.html">যোগাযোগ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="urgent-bar">
+    <div class="container urgent-bar-inner">
+      <div class="urgent-text"><span class="urgent-badge">জরুরি বিজ্ঞপ্তি</span> যেকোনো নোটিশে ক্লিক করে সম্পূর্ণ বিবরণ ও স্মারক নম্বর দেখতে পারবেন।</div>
+      <a class="urgent-link" href="./admission.html">ভর্তি নির্দেশিকা &rarr;</a>
+    </div>
+  </div>
+
+  <section class="page-banner">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="ব্রেডক্রাম্ব"><a href="./index.html">হোম</a> / <span>নোটিশ বোর্ড</span></nav>
+      <h1>নোটিশ ও বিজ্ঞপ্তি বোর্ড</h1>
+      <p>ভর্তি সংক্রান্ত, পরীক্ষা ও ফলাফল এবং ছুটি ও প্রশাসনিক সকল আনুষ্ঠানিক ঘোষণা।</p>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <!-- Pure CSS :target anchors for category filtering -->
+    <span id="n-all" class="target-anchor" aria-hidden="true"></span>
+    <span id="n-admission" class="target-anchor" aria-hidden="true"></span>
+    <span id="n-exam" class="target-anchor" aria-hidden="true"></span>
+    <span id="n-admin" class="target-anchor" aria-hidden="true"></span>
+
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <span class="eyebrow">প্রাতিষ্ঠানিক লেজার</span>
+          <h2>সকল বিজ্ঞপ্তি তালিকা</h2>
+        </div>
+        <nav class="filter-tabs" aria-label="নোটিশ বিভাগ">
+          <a href="#n-all" class="filter-tab tab-default">সব নোটিশ</a>
+          <a href="#n-admission" class="filter-tab tab-admission">ভর্তি সংক্রান্ত</a>
+          <a href="#n-exam" class="filter-tab tab-exam">পরীক্ষা ও ফলাফল</a>
+          <a href="#n-admin" class="filter-tab tab-admin">ছুটি ও প্রশাসনিক</a>
+        </nav>
+      </div>
+
+      <!-- === EDITABLE SECTION: NOTICES LIST === -->
+      <div class="notice-ledger">
+        <details class="notice-entry" data-cat="admission" open>
+          <summary>
+            <div class="notice-date-col">
+              <time datetime="2026-12-28">২৮ ডিসেম্বর ২০২৬</time>
+              <span class="notice-ref">স্মারক: তদামা/ভর্তি/২০২৭-০১</span>
+            </div>
+            <div class="notice-title-col">
+              <span class="badge badge-urgent">ভর্তি সংক্রান্ত · জরুরি</span>
+              <h3>২০২৭ শিক্ষাবর্ষে ইবতেদায়ী (১ম–৫ম) ও দাখিল (৬ষ্ঠ–১০ম) শ্রেণিতে ভর্তি বিজ্ঞপ্তি</h3>
+            </div>
+            <span class="notice-toggle-hint">বিস্তারিত</span>
+          </summary>
+          <div class="notice-body-full">
+            <p>সকল অভিভাবক ও আগ্রহী শিক্ষার্থীদের জানানো যাচ্ছে যে, ২০২৭ শিক্ষাবর্ষের জন্য ইবতেদায়ী ১ম থেকে ৫ম শ্রেণি এবং দাখিল ৬ষ্ঠ থেকে ১০ম শ্রেণিতে নতুন শিক্ষার্থী ভর্তি কার্যক্রম শুরু হয়েছে।</p>
+            <p><strong>আবেদনের শেষ তারিখ:</strong> ২০ জানুয়ারি ২০২৭। <strong>প্রয়োজনীয় কাগজপত্র:</strong> জন্মনিবন্ধনের সত্যায়িত কপি, পূর্ববর্তী শ্রেণির প্রত্যয়নপত্র/প্রশংসাপত্র, ২ কপি পাসপোর্ট সাইজ ছবি এবং অভিভাবকের জাতীয় পরিচয়পত্রের কপি।</p>
+            <p><a class="urgent-link" href="./admission.html">সম্পূর্ণ ভর্তি তথ্য ও ফি কাঠামো দেখুন &rarr;</a></p>
+          </div>
+        </details>
+
+        <details class="notice-entry" data-cat="exam">
+          <summary>
+            <div class="notice-date-col">
+              <time datetime="2026-12-20">২০ ডিসেম্বর ২০২৬</time>
+              <span class="notice-ref">স্মারক: তদামা/পরীক্ষা/২০২৬-১৮</span>
+            </div>
+            <div class="notice-title-col">
+              <span class="badge badge-gold">পরীক্ষা ও ফলাফল</span>
+              <h3>দাখিল নির্বাচনি (টেস্ট) পরীক্ষার ফলাফল ও নম্বরপত্র বিতরণ সূচি</h3>
+            </div>
+            <span class="notice-toggle-hint">বিস্তারিত</span>
+          </summary>
+          <div class="notice-body-full">
+            <p>২০২৭ সালের দাখিল পরীক্ষার্থীদের নির্বাচনি পরীক্ষার ফলাফল প্রকাশ করা হয়েছে। আগামী ২৪ ও ২৫ ডিসেম্বর সকাল ১০টা থেকে দুপুর ১টা পর্যন্ত সংশ্লিষ্ট শ্রেণিশিক্ষকের নিকট থেকে নম্বরপত্র সংগ্রহ করা যাবে।</p>
+            <p>যে সকল শিক্ষার্থীর উপস্থিতি কম বা ফলাফল অসন্তোষজনক, তাদের অভিভাবকসহ সুপারিনটেনডেন্টের কক্ষে সাক্ষাৎ করার নির্দেশ দেওয়া হলো।</p>
+          </div>
+        </details>
+
+        <details class="notice-entry" data-cat="admin">
+          <summary>
+            <div class="notice-date-col">
+              <time datetime="2026-12-14">১৪ ডিসেম্বর ২০২৬</time>
+              <span class="notice-ref">স্মারক: তদামা/প্রশা/২০২৬-৪২</span>
+            </div>
+            <div class="notice-title-col">
+              <span class="badge badge-emerald">ছুটি ও প্রশাসনিক</span>
+              <h3>বার্ষিক ওয়াজ মাহফিল, দোয়া ও পুরস্কার বিতরণী অনুষ্ঠান প্রসঙ্গে</h3>
+            </div>
+            <span class="notice-toggle-hint">বিস্তারিত</span>
+          </summary>
+          <div class="notice-body-full">
+            <p>আগামী ২৫ জানুয়ারি ২০২৭ রোজ সোমবার মাদ্রাসা প্রাঙ্গণে বার্ষিক ওয়াজ মাহফিল, কৃতী শিক্ষার্থী সংবর্ধনা ও পুরস্কার বিতরণী অনুষ্ঠান অনুষ্ঠিত হবে। উক্ত অনুষ্ঠানে সকল অভিভাবক, প্রাক্তন শিক্ষার্থী ও এলাকাবাসীকে সবান্ধব আমন্ত্রণ জানানো যাচ্ছে।</p>
+          </div>
+        </details>
+
+        <details class="notice-entry" data-cat="admission">
+          <summary>
+            <div class="notice-date-col">
+              <time datetime="2026-12-08">০৮ ডিসেম্বর ২০২৬</time>
+              <span class="notice-ref">স্মারক: তদামা/বৃত্তি/২০২৬-১১</span>
+            </div>
+            <div class="notice-title-col">
+              <span class="badge badge-gold">ভর্তি ও বৃত্তি</span>
+              <h3>সরকারি উপবৃত্তি ও মাদ্রাসা মেধাবৃত্তির আবেদন গ্রহণ সংক্রান্ত বিজ্ঞপ্তি</h3>
+            </div>
+            <span class="notice-toggle-hint">বিস্তারিত</span>
+          </summary>
+          <div class="notice-body-full">
+            <p>যোগ্য ও মেধাবী শিক্ষার্থীদের জন্য সরকারি উপবৃত্তির তথ্য হালনাগাদ চলছে। প্রয়োজনীয় ব্যাংক/মোবাইল ব্যাংকিং তথ্যসহ শ্রেণিশিক্ষকের নিকট আগামী ৩১ ডিসেম্বরের মধ্যে ফরম জমা দেওয়ার অনুরোধ করা হলো।</p>
+          </div>
+        </details>
+
+        <details class="notice-entry" data-cat="exam">
+          <summary>
+            <div class="notice-date-col">
+              <time datetime="2026-12-01">০১ ডিসেম্বর ২০২৬</time>
+              <span class="notice-ref">স্মারক: তদামা/পরীক্ষা/২০২৬-১৫</span>
+            </div>
+            <div class="notice-title-col">
+              <span class="badge badge-muted">পরীক্ষা ও ফলাফল</span>
+              <h3>বার্ষিক পরীক্ষার উত্তরপত্র পুনঃনিরীক্ষণ আবেদনের সময়সীমা</h3>
+            </div>
+            <span class="notice-toggle-hint">বিস্তারিত</span>
+          </summary>
+          <div class="notice-body-full">
+            <p>ইবতেদায়ী ও দাখিল শ্রেণির বার্ষিক পরীক্ষার ফলাফল প্রকাশিত হয়েছে। কোনো শিক্ষার্থী উত্তরপত্র পুনঃনিরীক্ষণ করতে চাইলে নির্ধারিত ফরমে অফিস শাখায় আবেদন জমা দিতে পারবে।</p>
+          </div>
+        </details>
+
+        <details class="notice-entry" data-cat="admin">
+          <summary>
+            <div class="notice-date-col">
+              <time datetime="2026-11-24">২৪ নভেম্বর ২০২৬</time>
+              <span class="notice-ref">স্মারক: তদামা/প্রশা/২০২৬-৩৯</span>
+            </div>
+            <div class="notice-title-col">
+              <span class="badge badge-emerald">ছুটি ও প্রশাসনিক</span>
+              <h3>শীতকালীন ছুটি ও অফিস সময়সূচি সংক্রান্ত বিজ্ঞপ্তি</h3>
+            </div>
+            <span class="notice-toggle-hint">বিস্তারিত</span>
+          </summary>
+          <div class="notice-body-full">
+            <p>সরকারি শিক্ষাপঞ্জি অনুযায়ী শীতকালীন ছুটিকালীন নিয়মিত শ্রেণি কার্যক্রম বন্ধ থাকবে; তবে ভর্তি ও জরুরি প্রশাসনিক কার্যক্রম সীমিত পরিসরে সকাল ১০টা থেকে দুপুর ২টা পর্যন্ত চালু থাকবে।</p>
+          </div>
+        </details>
+      </div>
+      <!-- === END EDITABLE SECTION: NOTICES LIST === -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img class="footer-logo" src="./assets/logo.svg" alt="তক্তারচালা দাখিল মাদ্রাসা লোগো" width="320" height="68" />
+        <p class="footer-desc">ইলম, আদব ও নৈতিক শিক্ষায় নিবেদিত বাংলাদেশ মাদ্রাসা শিক্ষা বোর্ড অনুমোদিত একটি ঐতিহ্যবাহী শিক্ষাপ্রতিষ্ঠান।</p>
+      </div>
+      <div>
+        <h2>দ্রুত লিংক</h2>
+        <ul class="footer-links">
+          <li><a href="./index.html">হোম</a></li>
+          <li><a href="./admission.html">ভর্তি তথ্য</a></li>
+          <li><a href="./posts.html">প্রবন্ধ ও সাহিত্য</a></li>
+          <li><a href="./gallery.html">গ্যালারি</a></li>
+          <li><a href="./about.html">আমাদের সম্পর্কে</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>যোগাযোগ</h2>
+        <address class="footer-contact">
+          <p><strong>ঠিকানা:</strong> তক্তারচালা, সখিপুর, টাঙ্গাইল</p>
+          <p><strong>ফোন:</strong> <a href="tel:+8801711000000">+৮৮০ ১৭১১-০০০০০০</a></p>
+          <p><strong>ইমেইল:</strong> <a href="mailto:info@takterchalamadrasah.edu.bd">info@takterchalamadrasah.edu.bd</a></p>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© ২০২৬–২০২৭ তক্তারচালা দাখিল মাদ্রাসা। সর্বস্বত্ব সংরক্ষিত।</p>
+        <a href="#top">উপরে ফিরুন &uarr;</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

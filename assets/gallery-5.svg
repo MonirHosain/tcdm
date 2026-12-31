@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="বার্ষিক ওয়াজ মাহফিল ও দোয়া অনুষ্ঠান">
+  <rect width="800" height="600" fill="#092E1C"/>
+  <!-- Warm canopy spotlights -->
+  <polygon points="220,0 80,460 360,460" fill="#E5C35A" fill-opacity="0.18"/>
+  <polygon points="580,0 440,460 720,460" fill="#E5C35A" fill-opacity="0.18"/>
+  <!-- Islamic arch stage backdrop -->
+  <path d="M120 440 V215 Q400 55 680 215 V440" fill="none" stroke="#C59B27" stroke-width="6"/>
+  <path d="M170 440 V235 Q400 105 630 235 V440" fill="none" stroke="#FAF8F2" stroke-width="2" stroke-opacity="0.35"/>
+  <!-- Hanging festoon lights -->
+  <path d="M0 90 Q100 140 200 90 T400 90 T600 90 T800 90" fill="none" stroke="#E5C35A" stroke-width="2.5"/>
+  <g fill="#F7E29C"><circle cx="100" cy="115" r="7"/><circle cx="300" cy="115" r="7"/><circle cx="500" cy="115" r="7"/><circle cx="700" cy="115" r="7"/></g>
+  <!-- Speaker podium -->
+  <rect x="358" y="340" width="84" height="100" rx="6" fill="#C59B27"/>
+  <circle cx="400" cy="285" r="22" fill="#FAF8F2"/>
+  <path d="M368 340 V320 A32 32 0 0 1 432 320 V340 Z" fill="#196B44"/>
+  <!-- Audience silhouettes -->
+  <rect x="0" y="440" width="800" height="92" fill="#062113"/>
+  <g fill="#0D4228">
+    <circle cx="120" cy="462" r="22"/><circle cx="205" cy="458" r="24"/><circle cx="295" cy="464" r="21"/>
+    <circle cx="505" cy="464" r="21"/><circle cx="595" cy="458" r="24"/><circle cx="680" cy="462" r="22"/>
+  </g>
+  <rect x="0" y="532" width="800" height="68" fill="#C59B27"/>
+  <text x="400" y="574" text-anchor="middle" font-family="'Hind Siliguri', sans-serif" font-size="22" font-weight="700" fill="#0A3620">বার্ষিক ওয়াজ মাহফিল ও দোয়া অনুষ্ঠান</text>
+</svg>

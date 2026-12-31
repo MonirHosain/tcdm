@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 76" width="360" height="76" role="img" aria-label="তক্তারচালা দাখিল মাদ্রাসা লোগো">
+  <defs>
+    <linearGradient id="crest-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F5132"/>
+      <stop offset="100%" stop-color="#0A3620"/>
+    </linearGradient>
+    <linearGradient id="gold-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E5C35A"/>
+      <stop offset="100%" stop-color="#B88E1E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 8-point Islamic geometric star crest -->
+  <g transform="translate(38, 38)">
+    <rect x="-26" y="-26" width="52" height="52" rx="6" fill="url(#crest-bg)" stroke="url(#gold-grad)" stroke-width="2"/>
+    <rect x="-26" y="-26" width="52" height="52" rx="6" transform="rotate(45)" fill="url(#crest-bg)" stroke="url(#gold-grad)" stroke-width="2"/>
+    <circle cx="0" cy="0" r="24" fill="#0A3822" stroke="url(#gold-grad)" stroke-width="1.5"/>
+
+    <!-- Crescent moon at top -->
+    <path d="M-2 -18 A6 6 0 1 1 6 -11 A4.6 4.6 0 1 0 -2 -18 Z" fill="url(#gold-grad)"/>
+
+    <!-- Minar silhouette -->
+    <path d="M-2.2 -10 L0 -14 L2.2 -10 L2.2 6 L-2.2 6 Z" fill="#FAF8F2" fill-opacity="0.9"/>
+    <rect x="-4" y="4" width="8" height="2" rx="1" fill="url(#gold-grad)"/>
+    <!-- Dome arch -->
+    <path d="M-10 8 Q0 -6 10 8 Z" fill="none" stroke="url(#gold-grad)" stroke-width="1.4" stroke-opacity="0.8"/>
+
+    <!-- Open Quran -->
+    <path d="M-16 10 C-9 6, -4 8, 0 12 C4 8, 9 6, 16 10 L16 17 C9 13.5, 4 15.5, 0 19 C-4 15.5, -9 13.5, -16 17 Z" fill="#FAF8F2"/>
+    <line x1="0" y1="12" x2="0" y2="19" stroke="#0F5132" stroke-width="1.2"/>
+  </g>
+
+  <!-- Bangla institutional typography -->
+  <text x="82" y="34" font-family="'Noto Serif Bengali', 'Hind Siliguri', serif" font-size="23" font-weight="700" fill="#0F5132">তক্তারচালা দাখিল মাদ্রাসা</text>
+  <line x1="82" y1="43" x2="296" y2="43" stroke="#C59B27" stroke-width="1.4"/>
+  <text x="82" y="60" font-family="'Hind Siliguri', sans-serif" font-size="12" font-weight="600" fill="#5A4A18" letter-spacing="0.4">তক্তারচালা, সখিপুর, টাঙ্গাইল · ইলম ও আমলের কেন্দ্র</text>
+</svg>

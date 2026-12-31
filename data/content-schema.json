@@ -1,0 +1,66 @@
+{
+  "_comment": "তক্তারচালা দাখিল মাদ্রাসার সকল বাংলা তথ্যের কেন্দ্রীয় JSON স্কিমা। GitHub Actions বা যেকোনো Headless CMS ব্যবহার করে এই ফাইল থেকে HTML পেজগুলো হালনাগাদ করা যাবে।",
+  "institution": {
+    "name": "তক্তারচালা দাখিল মাদ্রাসা",
+    "englishName": "Takterchala Dakhil Madrasah",
+    "motto": "ইলম, আদব ও নৈতিক শিক্ষার আলোকবর্তিকা",
+    "address": "তক্তারচালা, সখিপুর, টাঙ্গাইল, বাংলাদেশ",
+    "phone": ["+৮৮০ ১৭১১-০০০০০০", "+৮৮০ ১৮১১-০০০০০০"],
+    "email": "info@takterchalamadrasah.edu.bd",
+    "officeHours": "রবিবার – বৃহস্পতিবার, সকাল ৯:০০ – বিকাল ৪:০০",
+    "guardianDeskHours": "সকাল ১০:০০ – দুপুর ১:০০",
+    "logo": "./assets/logo.svg"
+  },
+  "stats": [
+    { "label": "শিক্ষার্থী সংখ্যা", "value": "৬৫০+" },
+    { "label": "অভিজ্ঞ শিক্ষকমণ্ডলী", "value": "২৪ জন" },
+    { "label": "বোর্ড পরীক্ষার সাফল্য", "value": "৯৮%" },
+    { "label": "সমৃদ্ধ লাইব্রেরি বই", "value": "২,২০০+" }
+  ],
+  "heroSlides": [
+    { "image": "./assets/hero-slide-1.svg", "title": "তক্তারচালা দাখিল মাদ্রাসা", "subtitle": "ইলম, আদব ও নৈতিক শিক্ষার আলোকবর্তিকা" },
+    { "image": "./assets/hero-slide-2.svg", "title": "মনোরম শ্রেণিকক্ষে মানসম্মত শিক্ষা", "subtitle": "অভিজ্ঞ শিক্ষকমণ্ডলী ও আধুনিক পাঠদান" },
+    { "image": "./assets/hero-slide-3.svg", "title": "সমৃদ্ধ পাঠাগার ও কুরআন পাঠচক্র", "subtitle": "জ্ঞানচর্চা ও চরিত্র গঠন" },
+    { "image": "./assets/hero-slide-4.svg", "title": "বোর্ড পরীক্ষার সাফল্য ও বার্ষিক মাহফিল", "subtitle": "সহশিক্ষা ও বার্ষিক আয়োজন" }
+  ],
+  "notices": [
+    { "date": "২৮ ডিসেম্বর ২০২৬", "ref": "তদামা/ভর্তি/২০২৭-০১", "category": "admission", "categoryLabel": "ভর্তি সংক্রান্ত", "priority": "জরুরি", "title": "২০২৭ শিক্ষাবর্ষে ইবতেদায়ী (১ম–৫ম) ও দাখিল (৬ষ্ঠ–১০ম) শ্রেণিতে ভর্তি বিজ্ঞপ্তি" },
+    { "date": "২০ ডিসেম্বর ২০২৬", "ref": "তদামা/পরীক্ষা/২০২৬-১৮", "category": "exam", "categoryLabel": "পরীক্ষা ও ফলাফল", "priority": "সাধারণ", "title": "দাখিল নির্বাচনি (টেস্ট) পরীক্ষার ফলাফল ও নম্বরপত্র বিতরণ সূচি" },
+    { "date": "১৪ ডিসেম্বর ২০২৬", "ref": "তদামা/প্রশা/২০২৬-৪২", "category": "admin", "categoryLabel": "ছুটি ও প্রশাসনিক", "priority": "সাধারণ", "title": "বার্ষিক ওয়াজ মাহফিল, দোয়া ও পুরস্কার বিতরণী অনুষ্ঠান প্রসঙ্গে" },
+    { "date": "০৮ ডিসেম্বর ২০২৬", "ref": "তদামা/বৃত্তি/২০২৬-১১", "category": "admission", "categoryLabel": "ভর্তি ও বৃত্তি", "priority": "সাধারণ", "title": "সরকারি উপবৃত্তি ও মাদ্রাসা মেধাবৃত্তির আবেদন গ্রহণ সংক্রান্ত বিজ্ঞপ্তি" },
+    { "date": "০১ ডিসেম্বর ২০২৬", "ref": "তদামা/পরীক্ষা/২০২৬-১৫", "category": "exam", "categoryLabel": "পরীক্ষা ও ফলাফল", "priority": "সাধারণ", "title": "বার্ষিক পরীক্ষার উত্তরপত্র পুনঃনিরীক্ষণ আবেদনের সময়সীমা" },
+    { "date": "২৪ নভেম্বর ২০২৬", "ref": "তদামা/প্রশা/২০২৬-৩৯", "category": "admin", "categoryLabel": "ছুটি ও প্রশাসনিক", "priority": "সাধারণ", "title": "শীতকালীন ছুটি ও অফিস সময়সূচি সংক্রান্ত বিজ্ঞপ্তি" }
+  ],
+  "admissionSchedule": [
+    { "event": "ভর্তি ফরম বিতরণ শুরু", "date": "০১ জানুয়ারি ২০২৭" },
+    { "event": "ফরম জমার শেষ তারিখ", "date": "২০ জানুয়ারি ২০২৭" },
+    { "event": "ভর্তি মূল্যায়ন ও সাক্ষাৎকার", "date": "২৩ জানুয়ারি ২০২৭" },
+    { "event": "চূড়ান্ত মেধা তালিকা প্রকাশ", "date": "২৬ জানুয়ারি ২০২৭" },
+    { "event": "নতুন শিক্ষাবর্ষের ক্লাস শুরু", "date": "০১ ফেব্রুয়ারি ২০২৭" }
+  ],
+  "posts": [
+    { "id": "article-1", "category": "ethics", "title": "আদর্শ ছাত্রজীবন গঠনে আদব ও সময়ানুবর্তিতার গুরুত্ব", "author": "মাওলানা মো. ইউসুফ আলী", "role": "সহকারী শিক্ষক", "image": "./assets/gallery-4.svg" },
+    { "id": "article-2", "category": "essay", "title": "আধুনিক বিজ্ঞান ও মাদ্রাসা শিক্ষার সমন্বিত পথচলা", "author": "মো. রাশেদুল ইসলাম", "role": "সহকারী শিক্ষক", "image": "./assets/gallery-3.svg" },
+    { "id": "article-3", "category": "poem", "title": "ভোরের আযান ও সবুজ মাদ্রাসা প্রাঙ্গণ", "author": "সাদিয়া আফরিন", "role": "দাখিল ৯ম শ্রেণি", "image": "./assets/gallery-8.svg" },
+    { "id": "article-4", "category": "ethics", "title": "সত্যবাদিতা ও আমানতদারিতা: মুমিনের শ্রেষ্ঠ ভূষণ", "author": "মোছা. ফাতেমা খাতুন", "role": "সহকারী শিক্ষিকা", "image": "./assets/gallery-2.svg" },
+    { "id": "article-5", "category": "essay", "title": "বোর্ড পরীক্ষার প্রস্তুতিতে নিয়মিত অনুশীলনের ভূমিকা", "author": "তানভীর হাসান", "role": "দাখিল ১০ম শ্রেণি", "image": "./assets/gallery-6.svg" },
+    { "id": "article-6", "category": "poem", "title": "জ্ঞানের মিনার ও আলোর কাফেলা", "author": "আব্দুল্লাহ আল মামুন", "role": "দাখিল ৮ম শ্রেণি", "image": "./assets/gallery-1.svg" }
+  ],
+  "faculty": [
+    { "name": "মাওলানা মো. আবদুর রহমান", "role": "সুপারিনটেনডেন্ট", "subject": "কামিল (হাদিস) · প্রশাসন ও তদারকি", "image": "./assets/principal.svg" },
+    { "name": "মাওলানা মো. ইউসুফ আলী", "role": "সহকারী মৌলভী", "subject": "কুরআন, হাদিস ও আরবি সাহিত্য", "image": "./assets/teacher-1.svg" },
+    { "name": "মো. রাশেদুল ইসলাম", "role": "সহকারী শিক্ষক", "subject": "বাংলা, সাহিত্য ও ইতিহাস", "image": "./assets/teacher-2.svg" },
+    { "name": "মোছা. ফাতেমা খাতুন", "role": "সহকারী শিক্ষিকা", "subject": "ইংরেজি ও ইসলামি নৈতিকতা", "image": "./assets/teacher-3.svg" },
+    { "name": "মো. কামরুল হাসান", "role": "সহকারী শিক্ষক", "subject": "গণিত, বিজ্ঞান ও তথ্যপ্রযুক্তি", "image": "./assets/teacher-4.svg" }
+  ],
+  "gallery": [
+    { "id": "lb-1", "category": "campus", "categoryLabel": "ক্যাম্পাস ও ভবন", "title": "প্রধান একাডেমিক ভবন", "image": "./assets/gallery-1.svg" },
+    { "id": "lb-2", "category": "campus", "categoryLabel": "ক্যাম্পাস ও ভবন", "title": "মসজিদ ও ইবাদতখানা", "image": "./assets/gallery-2.svg" },
+    { "id": "lb-3", "category": "classroom", "categoryLabel": "শ্রেণিকক্ষ ও পাঠদান", "title": "দাখিল শ্রেণিকক্ষ পাঠদান", "image": "./assets/gallery-3.svg" },
+    { "id": "lb-4", "category": "classroom", "categoryLabel": "শ্রেণিকক্ষ ও পাঠদান", "title": "পাঠাগার ও কুরআন পাঠচক্র", "image": "./assets/gallery-4.svg" },
+    { "id": "lb-5", "category": "events", "categoryLabel": "বার্ষিক মাহফিল ও অনুষ্ঠান", "title": "বার্ষিক ওয়াজ মাহফিল", "image": "./assets/gallery-5.svg" },
+    { "id": "lb-6", "category": "events", "categoryLabel": "বার্ষিক মাহফিল ও অনুষ্ঠান", "title": "কৃতী শিক্ষার্থী সংবর্ধনা", "image": "./assets/gallery-6.svg" },
+    { "id": "lb-7", "category": "sports", "categoryLabel": "ক্রীড়া ও সহশিক্ষা", "title": "বার্ষিক ক্রীড়া প্রতিযোগিতা", "image": "./assets/gallery-7.svg" },
+    { "id": "lb-8", "category": "sports", "categoryLabel": "ক্রীড়া ও সহশিক্ষা", "title": "হামদ-নাত ও ক্বিরাত আসর", "image": "./assets/gallery-8.svg" }
+  ]
+}

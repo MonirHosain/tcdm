@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>গ্যালারি — তক্তারচালা দাখিল মাদ্রাসা</title>
+  <meta name="description" content="তক্তারচালা দাখিল মাদ্রাসার ক্যাম্পাস, শ্রেণিকক্ষ, বার্ষিক মাহফিল ও ক্রীড়া প্রতিযোগিতার ছবি।" />
+  <meta name="theme-color" content="#0F5132" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="icon" type="image/svg+xml" href="./assets/logo.svg" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">মূল অংশে যান</a>
+
+  <div class="ticker-bar" aria-label="সর্বশেষ নোটিশ স্ক্রলার">
+    <span class="ticker-label">সর্বশেষ নোটিশ:</span>
+    <div class="ticker-track-wrap">
+      <div class="ticker-track">
+        <a href="./notices.html#n-admission">২০২৭ শিক্ষাবর্ষে ইবতেদায়ী ও দাখিল শ্রেণিতে ভর্তি আবেদন চলছে।</a>
+        <span class="ticker-sep" aria-hidden="true">◆</span>
+        <a href="./notices.html#n-admin">বার্ষিক ওয়াজ মাহফিল ও পুরস্কার বিতরণী অনুষ্ঠান আগামী ২৫ জানুয়ারি।</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand-link" href="./index.html">
+        <img class="brand-logo" src="./assets/logo.svg" alt="তক্তারচালা দাখিল মাদ্রাসা লোগো" width="360" height="76" />
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="মেনু খুলুন বা বন্ধ করুন" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span><span></span><span></span></label>
+      <nav class="site-nav" aria-label="প্রধান নেভিগেশন">
+        <ul class="nav-list">
+          <li><a href="./index.html">হোম</a></li>
+          <li><a href="./notices.html">নোটিশ</a></li>
+          <li><a href="./admission.html">ভর্তি তথ্য</a></li>
+          <li><a href="./posts.html">প্রবন্ধ ও সাহিত্য</a></li>
+          <li><a href="./gallery.html" aria-current="page">গ্যালারি</a></li>
+          <li><a href="./about.html">আমাদের সম্পর্কে</a></li>
+          <li><a href="./contact.html">যোগাযোগ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="urgent-bar">
+    <div class="container urgent-bar-inner">
+      <div class="urgent-text"><span class="urgent-badge">ফটো আর্কাইভ</span> যেকোনো ছবিতে ক্লিক করে বড় আকারে (লাইটবক্স) দেখুন।</div>
+      <a class="urgent-link" href="./admission.html">ভর্তি তথ্য &rarr;</a>
+    </div>
+  </div>
+
+  <section class="page-banner">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="ব্রেডক্রাম্ব"><a href="./index.html">হোম</a> / <span>গ্যালারি</span></nav>
+      <h1>ক্যাম্পাস ফটো গ্যালারি</h1>
+      <p>মাদ্রাসার ভবন, পাঠদান, বার্ষিক মাহফিল এবং ক্রীড়া ও সহশিক্ষা কার্যক্রমের স্মৃতিময় মুহূর্ত।</p>
+    </div>
+  </section>
+
+  <main id="main-content" class="section">
+    <!-- Pure CSS :target filter anchors -->
+    <span id="cat-all" class="target-anchor" aria-hidden="true"></span>
+    <span id="cat-campus" class="target-anchor" aria-hidden="true"></span>
+    <span id="cat-classroom" class="target-anchor" aria-hidden="true"></span>
+    <span id="cat-events" class="target-anchor" aria-hidden="true"></span>
+    <span id="cat-sports" class="target-anchor" aria-hidden="true"></span>
+
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <span class="eyebrow">বিভাগ নির্বাচন</span>
+          <h2>সকল আলোকচিত্র</h2>
+        </div>
+        <nav class="filter-tabs" aria-label="গ্যালারি বিভাগ">
+          <a href="#cat-all" class="filter-tab tab-default">সব ছবি</a>
+          <a href="#cat-campus" class="filter-tab tab-campus">ক্যাম্পাস ও ভবন</a>
+          <a href="#cat-classroom" class="filter-tab tab-classroom">শ্রেণিকক্ষ ও পাঠদান</a>
+          <a href="#cat-events" class="filter-tab tab-events">বার্ষিক মাহফিল ও অনুষ্ঠান</a>
+          <a href="#cat-sports" class="filter-tab tab-sports">ক্রীড়া ও সহশিক্ষা</a>
+        </nav>
+      </div>
+
+      <!-- === EDITABLE SECTION: GALLERY ITEMS === -->
+      <div class="grid-4 gallery-grid">
+        <figure class="gallery-card" data-cat="campus">
+          <a href="#lb-1" class="gallery-thumb"><img src="./assets/gallery-1.svg" alt="মাদ্রাসার প্রধান একাডেমিক ভবন ও সবুজ প্রাঙ্গণ" width="800" height="600" loading="lazy" /><span class="zoom-pill">বড় করে দেখুন</span></a>
+          <figcaption class="gallery-meta"><span class="badge badge-emerald">ক্যাম্পাস ও ভবন</span><h3>প্রধান একাডেমিক ভবন</h3><p>সুবিশাল ও মনোরম পরিবেশে মাদ্রাসার মূল একাডেমিক ভবন।</p></figcaption>
+        </figure>
+
+        <figure class="gallery-card" data-cat="campus">
+          <a href="#lb-2" class="gallery-thumb"><img src="./assets/gallery-2.svg" alt="মসজিদ ও ইবাদতখানা প্রাঙ্গণ" width="800" height="600" loading="lazy" /><span class="zoom-pill">বড় করে দেখুন</span></a>
+          <figcaption class="gallery-meta"><span class="badge badge-emerald">ক্যাম্পাস ও ভবন</span><h3>মসজিদ ও ইবাদতখানা</h3><p>নিয়মিত জামাতে সালাত আদায়ের জন্য সুসজ্জিত মাদ্রাসা মসজিদ।</p></figcaption>
+        </figure>
+
+        <figure class="gallery-card" data-cat="classroom">
+          <a href="#lb-3" class="gallery-thumb"><img src="./assets/gallery-3.svg" alt="শ্রেণিকক্ষে শিক্ষার্থীদের মনোযোগী পাঠদান" width="800" height="600" loading="lazy" /><span class="zoom-pill">বড় করে দেখুন</span></a>
+          <figcaption class="gallery-meta"><span class="badge badge-gold">শ্রেণিকক্ষ ও পাঠদান</span><h3>দাখিল শ্রেণিকক্ষ পাঠদান</h3><p>অভিজ্ঞ শিক্ষকদের তত্ত্বাবধানে আনন্দঘন পাঠদান কার্যক্রম।</p></figcaption>
+        </figure>
+
+        <figure class="gallery-card" data-cat="classroom">
+          <a href="#lb-4" class="gallery-thumb"><img src="./assets/gallery-4.svg" alt="মাদ্রাসা লাইব্রেরি ও কুরআন পাঠচক্র" width="800" height="600" loading="lazy" /><span class="zoom-pill">বড় করে দেখুন</span></a>
+          <figcaption class="gallery-meta"><span class="badge badge-gold">শ্রেণিকক্ষ ও পাঠদান</span><h3>পাঠাগার ও কুরআন পাঠচক্র</h3><p>দুই সহস্রাধিক বইসমৃদ্ধ পাঠাগার ও নীরব পাঠকক্ষ।</p></figcaption>
+        </figure>
+
+        <figure class="gallery-card" data-cat="events">
+          <a href="#lb-5" class="gallery-thumb"><img src="./assets/gallery-5.svg" alt="বার্ষিক ওয়াজ মাহফিল ও দোয়া অনুষ্ঠান" width="800" height="600" loading="lazy" /><span class="zoom-pill">বড় করে দেখুন</span></a>
+          <figcaption class="gallery-meta"><span class="badge badge-urgent">বার্ষিক মাহফিল ও অনুষ্ঠান</span><h3>বার্ষিক ওয়াজ মাহফিল</h3><p>দেশবরেণ্য আলেমদের উপস্থিতিতে বার্ষিক দোয়া ও মাহফিল।</p></figcaption>
+        </figure>
+
+        <figure class="gallery-card" data-cat="events">
+          <a href="#lb-6" class="gallery-thumb"><img src="./assets/gallery-6.svg" alt="বার্ষিক পুরস্কার বিতরণ ও কৃতী শিক্ষার্থী সংবর্ধনা" width="800" height="600" loading="lazy" /><span class="zoom-pill">বড় করে দেখুন</span></a>
+          <figcaption class="gallery-meta"><span class="badge badge-urgent">বার্ষিক মাহফিল ও অনুষ্ঠান</span><h3>কৃতী শিক্ষার্থী সংবর্ধনা</h3><p>বোর্ড ও বার্ষিক পরীক্ষায় কৃতীদের মাঝে পুরস্কার বিতরণ।</p></figcaption>
+        </figure>
+
+        <figure class="gallery-card" data-cat="sports">
+          <a href="#lb-7" class="gallery-thumb"><img src="./assets/gallery-7.svg" alt="বার্ষিক ক্রীড়া প্রতিযোগিতা ও মাঠের দৃশ্য" width="800" height="600" loading="lazy" /><span class="zoom-pill">বড় করে দেখুন</span></a>
+          <figcaption class="gallery-meta"><span class="badge badge-emerald">ক্রীড়া ও সহশিক্ষা</span><h3>বার্ষিক ক্রীড়া প্রতিযোগিতা</h3><p>শারীরিক ও মানসিক বিকাশে বার্ষিক দৌড় ও ক্রীড়া আসর।</p></figcaption>
+        </figure>
+
+        <figure class="gallery-card" data-cat="sports">
+          <a href="#lb-8" class="gallery-thumb"><img src="./assets/gallery-8.svg" alt="হামদ-নাত ও ক্বিরাত প্রতিযোগিতা" width="800" height="600" loading="lazy" /><span class="zoom-pill">বড় করে দেখুন</span></a>
+          <figcaption class="gallery-meta"><span class="badge badge-emerald">ক্রীড়া ও সহশিক্ষা</span><h3>হামদ-নাত ও ক্বিরাত আসর</h3><p>শিক্ষার্থীদের সুললিত কণ্ঠে কুরআন তিলাওয়াত ও ইসলামী সংগীত।</p></figcaption>
+        </figure>
+      </div>
+      <!-- === END EDITABLE SECTION: GALLERY ITEMS === -->
+    </div>
+  </main>
+
+  <!-- Pure-CSS :target Lightbox Overlays -->
+  <div id="lb-1" class="modal" role="dialog" aria-modal="true"><a href="#cat-all" class="modal-backdrop"></a><div class="modal-box"><a href="#cat-all" class="modal-close">&times;</a><img class="modal-img" src="./assets/gallery-1.svg" alt="প্রধান একাডেমিক ভবন" /><div class="modal-body"><span class="badge badge-emerald">ক্যাম্পাস ও ভবন</span><h3>প্রধান একাডেমিক ভবন</h3><p>তক্তারচালা দাখিল মাদ্রাসার প্রধান একাডেমিক ভবন ও সবুজ প্রাঙ্গণ।</p><div class="modal-nav"><a href="#lb-8">&larr; পূর্ববর্তী</a><a href="#lb-2">পরবর্তী &rarr;</a></div></div></div></div>
+  <div id="lb-2" class="modal" role="dialog" aria-modal="true"><a href="#cat-all" class="modal-backdrop"></a><div class="modal-box"><a href="#cat-all" class="modal-close">&times;</a><img class="modal-img" src="./assets/gallery-2.svg" alt="মসজিদ ও ইবাদতখানা" /><div class="modal-body"><span class="badge badge-emerald">ক্যাম্পাস ও ভবন</span><h3>মসজিদ ও ইবাদতখানা প্রাঙ্গণ</h3><p>শিক্ষক ও শিক্ষার্থীদের নিয়মিত জামাতে নামাজ আদায়ের স্থান।</p><div class="modal-nav"><a href="#lb-1">&larr; পূর্ববর্তী</a><a href="#lb-3">পরবর্তী &rarr;</a></div></div></div></div>
+  <div id="lb-3" class="modal" role="dialog" aria-modal="true"><a href="#cat-all" class="modal-backdrop"></a><div class="modal-box"><a href="#cat-all" class="modal-close">&times;</a><img class="modal-img" src="./assets/gallery-3.svg" alt="শ্রেণিকক্ষে পাঠদান" /><div class="modal-body"><span class="badge badge-gold">শ্রেণিকক্ষ ও পাঠদান</span><h3>দাখিল শ্রেণিকক্ষ পাঠদান</h3><p>মনোরম শ্রেণিকক্ষে বিষয়ভিত্তিক পাঠদান ও অনুশীলন।</p><div class="modal-nav"><a href="#lb-2">&larr; পূর্ববর্তী</a><a href="#lb-4">পরবর্তী &rarr;</a></div></div></div></div>
+  <div id="lb-4" class="modal" role="dialog" aria-modal="true"><a href="#cat-all" class="modal-backdrop"></a><div class="modal-box"><a href="#cat-all" class="modal-close">&times;</a><img class="modal-img" src="./assets/gallery-4.svg" alt="পাঠাগার ও কুরআন পাঠচক্র" /><div class="modal-body"><span class="badge badge-gold">শ্রেণিকক্ষ ও পাঠদান</span><h3>পাঠাগার ও কুরআন পাঠচক্র</h3><p>সমৃদ্ধ লাইব্রেরি ও কুরআন তিলাওয়াত অনুশীলন কর্নার।</p><div class="modal-nav"><a href="#lb-3">&larr; পূর্ববর্তী</a><a href="#lb-5">পরবর্তী &rarr;</a></div></div></div></div>
+  <div id="lb-5" class="modal" role="dialog" aria-modal="true"><a href="#cat-all" class="modal-backdrop"></a><div class="modal-box"><a href="#cat-all" class="modal-close">&times;</a><img class="modal-img" src="./assets/gallery-5.svg" alt="বার্ষিক ওয়াজ মাহফিল" /><div class="modal-body"><span class="badge badge-urgent">বার্ষিক মাহফিল ও অনুষ্ঠান</span><h3>বার্ষিক ওয়াজ মাহফিল ও দোয়া অনুষ্ঠান</h3><p>প্রতি বছর শীতকালে আয়োজিত আমাদের ঐতিহ্যবাহী মাহফিল।</p><div class="modal-nav"><a href="#lb-4">&larr; পূর্ববর্তী</a><a href="#lb-6">পরবর্তী &rarr;</a></div></div></div></div>
+  <div id="lb-6" class="modal" role="dialog" aria-modal="true"><a href="#cat-all" class="modal-backdrop"></a><div class="modal-box"><a href="#cat-all" class="modal-close">&times;</a><img class="modal-img" src="./assets/gallery-6.svg" alt="কৃতী শিক্ষার্থী সংবর্ধনা" /><div class="modal-body"><span class="badge badge-urgent">বার্ষিক মাহফিল ও অনুষ্ঠান</span><h3>বার্ষিক পুরস্কার বিতরণ ও কৃতী শিক্ষার্থী সংবর্ধনা</h3><p>বোর্ড পরীক্ষায় ভালো ফলাফলকারীদের বিশেষ সম্মাননা।</p><div class="modal-nav"><a href="#lb-5">&larr; পূর্ববর্তী</a><a href="#lb-7">পরবর্তী &rarr;</a></div></div></div></div>
+  <div id="lb-7" class="modal" role="dialog" aria-modal="true"><a href="#cat-all" class="modal-backdrop"></a><div class="modal-box"><a href="#cat-all" class="modal-close">&times;</a><img class="modal-img" src="./assets/gallery-7.svg" alt="বার্ষিক ক্রীড়া প্রতিযোগিতা" /><div class="modal-body"><span class="badge badge-emerald">ক্রীড়া ও সহশিক্ষা</span><h3>বার্ষিক ক্রীড়া প্রতিযোগিতা ও মাঠ</h3><p>শিক্ষার্থীদের দলগত খেলাধুলা ও বার্ষিক দৌড় প্রতিযোগিতা।</p><div class="modal-nav"><a href="#lb-6">&larr; পূর্ববর্তী</a><a href="#lb-8">পরবর্তী &rarr;</a></div></div></div></div>
+  <div id="lb-8" class="modal" role="dialog" aria-modal="true"><a href="#cat-all" class="modal-backdrop"></a><div class="modal-box"><a href="#cat-all" class="modal-close">&times;</a><img class="modal-img" src="./assets/gallery-8.svg" alt="হামদ-নাত ও ক্বিরাত প্রতিযোগিতা" /><div class="modal-body"><span class="badge badge-emerald">ক্রীড়া ও সহশিক্ষা</span><h3>হামদ-নাত, গজল ও ক্বিরাত প্রতিযোগিতা</h3><p>সাহিত্য ও ইসলামি সাংস্কৃতিক প্রতিযোগিতার বিশেষ আসর।</p><div class="modal-nav"><a href="#lb-7">&larr; পূর্ববর্তী</a><a href="#lb-1">পরবর্তী &rarr;</a></div></div></div></div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img class="footer-logo" src="./assets/logo.svg" alt="তক্তারচালা দাখিল মাদ্রাসা লোগো" width="320" height="68" />
+        <p class="footer-desc">ইলম, আদব ও নৈতিক শিক্ষায় নিবেদিত বাংলাদেশ মাদ্রাসা শিক্ষা বোর্ড অনুমোদিত একটি ঐতিহ্যবাহী শিক্ষাপ্রতিষ্ঠান।</p>
+      </div>
+      <div>
+        <h2>দ্রুত লিংক</h2>
+        <ul class="footer-links">
+          <li><a href="./index.html">হোম</a></li>
+          <li><a href="./notices.html">নোটিশ বোর্ড</a></li>
+          <li><a href="./admission.html">ভর্তি তথ্য</a></li>
+          <li><a href="./posts.html">প্রবন্ধ ও সাহিত্য</a></li>
+          <li><a href="./about.html">আমাদের সম্পর্কে</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>যোগাযোগ</h2>
+        <address class="footer-contact">
+          <p><strong>ঠিকানা:</strong> তক্তারচালা, সখিপুর, টাঙ্গাইল</p>
+          <p><strong>ফোন:</strong> <a href="tel:+8801711000000">+৮৮০ ১৭১১-০০০০০০</a></p>
+          <p><strong>ইমেইল:</strong> <a href="mailto:info@takterchalamadrasah.edu.bd">info@takterchalamadrasah.edu.bd</a></p>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© ২০২৬–২০২৭ তক্তারচালা দাখিল মাদ্রাসা। সর্বস্বত্ব সংরক্ষিত।</p>
+        <a href="#top">উপরে ফিরুন &uarr;</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="সহকারী শিক্ষিকা প্রতিকৃতি">
+  <rect width="400" height="400" fill="#0B3D26"/>
+  <path d="M40 400 V190 Q200 45 360 190 V400 Z" fill="#FAF8F2" stroke="#C59B27" stroke-width="5"/>
+  <!-- Hijab outer drape -->
+  <path d="M108 400 V240 C108 158, 146 116, 200 116 C254 116, 292 158, 292 240 V400 Z" fill="#0F5132"/>
+  <path d="M132 400 V252 C132 180, 160 142, 200 142 C240 142, 268 180, 268 252 V400 Z" fill="#196B44"/>
+  <!-- Face -->
+  <ellipse cx="200" cy="184" rx="44" ry="52" fill="#DCA982"/>
+  <!-- Gold pin accent -->
+  <circle cx="200" cy="264" r="5" fill="#C59B27"/>
+  <!-- Facial features -->
+  <circle cx="184" cy="180" r="3.2" fill="#1E2421"/>
+  <circle cx="216" cy="180" r="3.2" fill="#1E2421"/>
+  <path d="M190 202 Q200 208 210 202" fill="none" stroke="#9B6342" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

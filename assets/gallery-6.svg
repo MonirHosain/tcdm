@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="বার্ষিক পুরস্কার বিতরণ ও কৃতী শিক্ষার্থী সংবর্ধনা">
+  <rect width="800" height="600" fill="#FAF8F2"/>
+  <rect x="0" y="0" width="800" height="400" fill="#0F5132"/>
+  <path d="M120 400 V190 Q400 75 680 190 V400 Z" fill="#145F3C" stroke="#C59B27" stroke-width="5"/>
+  <!-- Gold trophy -->
+  <path d="M348 195 H452 V245 Q400 315 348 245 Z" fill="#E5C35A" stroke="#FAF8F2" stroke-width="3"/>
+  <rect x="385" y="292" width="30" height="58" fill="#C59B27"/>
+  <rect x="348" y="346" width="104" height="22" rx="5" fill="#C59B27"/>
+  <!-- Stars -->
+  <polygon points="240,185 247,205 268,205 251,218 257,238 240,226 223,238 229,218 212,205 233,205" fill="#E5C35A"/>
+  <polygon points="560,185 567,205 588,205 571,218 577,238 560,226 543,238 549,218 532,205 553,205" fill="#E5C35A"/>
+  <!-- Ribbons -->
+  <rect x="0" y="400" width="800" height="132" fill="#EAE2CE"/>
+  <text x="400" y="476" text-anchor="middle" font-family="'Noto Serif Bengali', serif" font-size="30" font-weight="700" fill="#0F5132">কৃতী শিক্ষার্থী সংবর্ধনা</text>
+  <rect x="0" y="532" width="800" height="68" fill="#0F5132"/>
+  <text x="400" y="574" text-anchor="middle" font-family="'Hind Siliguri', sans-serif" font-size="22" font-weight="600" fill="#FAF8F2">বার্ষিক পুরস্কার বিতরণী অনুষ্ঠান</text>
+</svg>
